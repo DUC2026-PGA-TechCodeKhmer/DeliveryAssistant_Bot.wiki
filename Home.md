@@ -16,5 +16,7 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 | Name | Role | Primary Responsibility |
 | :--- | :--- | :--- |
 | NOK Sreylinh | Project Manager | Planning, Wiki, and Issues |
-| Student B | Lead Developer | Bot Logic and API Integration |
-| Student C | QA / Tester | Bug Hunting and User Feedback |
+| PHOL Pheas  | Lead Developer | Bot Logic and API Integration |
+| THA Channthy | QA / Tester | Bug Hunting and User Feedback |
+| THAI Phanet | QA / Tester | Bug Hunting and User Feedback |
+| BORN Chantha | QA / Tester | Bug Hunting and User Feedback |
