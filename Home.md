@@ -1,4 +1,4 @@
-# [Virtual Company Name] - Project Dashboard
+# [Tech Code Khmer(TCK)] - Project Dashboard
 
 Welcome to the official project documentation for our Telegram Bot solution. This bot is developed as part of the Software Project Development course (2026).
 
