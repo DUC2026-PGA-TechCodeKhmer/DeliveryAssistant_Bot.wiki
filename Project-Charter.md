@@ -4,7 +4,7 @@
 Describe the specific "pain point" your chosen SME faces. Why do they need a Telegram bot instead of a website or app?
 
 ## 2. Project Objectives (SMART)
-* **Specific:** What exactly will the bot do?
+* **Specific:** What exactly will the bot do:
 + The Telegram bot will:
 - Display product information
 - Show prices and stock availability
@@ -17,13 +17,13 @@ Describe the specific "pain point" your chosen SME faces. Why do they need a Tel
 - Response time is under 3 seconds
 - At least 80% of common customer questions are answered automatically
 - The SME reduces manual customer support work by at least 50%
-* **Achievable:** Can we build this in 7 remaining weeks?
+* **Achievable:** Can we build this in 7 remaining weeks:
 + Yes, the project can be completed within the remaining 7 weeks because:
 - Telegram provides a ready-to-use Bot API
 - The features are simple and focused
 - The development tools are free and widely available
 - The scope is manageable for a student project timeline
-* **Relevant:** Does it solve the SME's actual problem?
+* **Relevant:** Does it solve the SME's actual problem:
 + This project directly solves the SME’s real problem by:
 - Improving customer response speed
 - Reducing repetitive manual work
