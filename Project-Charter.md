@@ -4,11 +4,11 @@
 + Pain Point:
 Customers wait too long for replies, and staff spend too much time answering repeated questions about products, prices, and orders.
 + They need a Telegram bot instead of a website or app because:
-Customers already use Telegram
-Fast automatic replies (24/7)
-Lower cost than a website or app
-Easy for SMEs to manage
-Helps handle orders and customer support quickly
+- Customers already use Telegram
+- Fast automatic replies (24/7)
+- Lower cost than a website or app
+- Easy for SMEs to manage
+- Helps handle orders and customer support quickly
 
 ## 2. Project Objectives (SMART)
 * **Specific:** The Telegram bot will do:
