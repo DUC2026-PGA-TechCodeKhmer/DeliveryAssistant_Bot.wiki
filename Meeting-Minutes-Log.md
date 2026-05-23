@@ -32,7 +32,7 @@
     * [Born Chantha] Development code and hosting.
     * [Phol Pheas] Editing Meeting Minutes.
     * [Nok Sreylinh] Editing Documents.
-    * [Tha Chanthy] Editing Project Charter and Stakeholder Analysis.
+    * [Tha Chanthy] Update Project Charter and Stakeholder Analysis
 
 ---
 
