@@ -1,4 +1,4 @@
-# Interview Data  
+# Sotfware Requirements Specification(SRS)
 Date: May 23th, 2026  
 
 ---
