@@ -4,7 +4,7 @@
 * **Attending:** [Thai Phanet], [Nok Sreylinh], [Tha Channthy], [Born Chantha], Phol Pheas]
 * **Status:** Phase 2 Audit
 * **Decisions Made:**
-    1. Selected the [Delivery Assistant] mockup.
+    1. Selected the [Delivery Assistant bot] mockup.
     2. Reset the repository to remove leaked API keys.
     3. Finalized Node.js as the backend language.
 * **Action Items:**
