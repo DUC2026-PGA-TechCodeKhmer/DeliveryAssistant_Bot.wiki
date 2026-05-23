@@ -22,11 +22,11 @@
 ## Week 5: [23/05/2026] - Project Realignment
 
 * **Attending:** [Thai Phanet], [Nok Sreylinh], [Tha Channthy], [Born Chantha], Phol Pheas]
-* **Status:** Phase 2 Audit
+* **Status:** Phase 3 Audit
 * **Decisions Made:**
     1. The bot will allow users to place delivery orders, check order status, and receive notifications directly through Telegram.
-    2. Reset the repository to remove leaked API keys.
-    3. Finalized Node.js as the backend language.
+    2. The team discussed improving user experience by simplifying the order process and notification system.
+    3. Documentation and project organization were checked to ensure readiness for the Phase 3 audit review.
 * **Action Items:**
     * [Thai Phanet] to finish the Wiki setup.
     * [Born Chantha] Development code and hosting.
