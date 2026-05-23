@@ -15,4 +15,25 @@
     * [Born Chantha] Editing Project Charter and Stakeholder Analysis.
 
 ---
-*(Add new entries at the top of this page every week)*
+
+
+# Meeting Minutes Log
+
+## Week 5: [23/05/2026] - Project Realignment
+
+* **Attending:** [Thai Phanet], [Nok Sreylinh], [Tha Channthy], [Born Chantha], Phol Pheas]
+* **Status:** Phase 2 Audit
+* **Decisions Made:**
+    1. The bot will allow users to place delivery orders, check order status, and receive notifications directly through Telegram.
+    2. Reset the repository to remove leaked API keys.
+    3. Finalized Node.js as the backend language.
+* **Action Items:**
+    * [Thai Phanet] to finish the Wiki setup.
+    * [Born Chantha] Development code and hosting.
+    * [Phol Pheas] Editing Meeting Minutes.
+    * [Nok Sreylinh] Editing Documents.
+    * [Tha Chanthy] Editing Project Charter and Stakeholder Analysis.
+
+---
+
+
