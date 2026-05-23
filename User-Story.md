@@ -5,31 +5,31 @@ Date: May 23th, 2026
 
 # Persona: Warehouse Staff
 
-- User A: Warehouse staff wants a faster way to contact customers after receiving packages in the warehouse.
+- NOK Sreylinh: Warehouse staff wants a faster way to contact customers after receiving packages in the warehouse.
 
-- User B: Warehouse staff spends too much time manually typing customer phone numbers into Telegram.
+- BORN CHANTHA: Warehouse staff spends too much time manually typing customer phone numbers into Telegram.
 
-- User C: Warehouse staff wants the system to automatically detect phone numbers from package images using OCR technology.
+- PHOL Pheas: Warehouse staff wants the system to automatically detect phone numbers from package images using OCR technology.
 
 ---
 
 # Persona: Delivery Driver
 
-- User A: Delivery driver wants customers to send GPS location directly through Telegram Bot.
+- THAI Phanet: Delivery driver wants customers to send GPS location directly through Telegram Bot.
 
-- User B: Delivery driver wants an easier way to notify customers when arriving at the destination.
+- THA Channthy: Delivery driver wants an easier way to notify customers when arriving at the destination.
 
-- User C: Delivery driver wants proof-of-delivery photo sharing to reduce customer disputes.
+- PHOL Pheas: Delivery driver wants proof-of-delivery photo sharing to reduce customer disputes.
 
 ---
 
 # Persona: Customer
 
-- User A: Customer wants a simple way to share delivery location through Telegram.
+- THAI Phanet: Customer wants a simple way to share delivery location through Telegram.
 
-- User B: Customer wants real-time notifications when the delivery driver arrives.
+- THA Channthy: Customer wants real-time notifications when the delivery driver arrives.
 
-- User C: Customer wants options to tell the driver whether to wait, leave the package outside, or leave it inside the house.
+- NOK Sreylinh: Customer wants options to tell the driver whether to wait, leave the package outside, or leave it inside the house.
 
 ---
 
