@@ -19,7 +19,7 @@
 
 # Meeting Minutes Log
 
-## Week 5: [23/05/2026] - Project Realignment
+## Week 6: [23/05/2026] - Project Realignment
 
 * **Attending:** [Thai Phanet], [Nok Sreylinh], [Tha Channthy], [Born Chantha], Phol Pheas]
 * **Status:** Phase 3 Audit
@@ -35,5 +35,25 @@
     * [Tha Chanthy] Update Project Charter and Stakeholder Analysis
 
 ---
+
+
+# Meeting Minutes Log
+
+## Week 7: [30/05/2026] - Project Realignment
+
+* **Attending:** [Thai Phanet], [Nok Sreylinh], [Tha Channthy], [Born Chantha], Phol Pheas]
+* **Status:** Phase 4 Audit
+* **Decisions Made:**
+    1. Choice database in telegram bot : "Database Schema"
+    2. Meeting to think to build Structure Diagram Database. 
+    3. Write diagram System Architecture for project.
+
+* **Action Items:**
+    * [Thai Phanet] to finish the Wiki setup.
+    * [Born Chantha] Development code and hosting.
+    * [Phol Pheas] Editing Meeting Minutes.
+    * [Nok Sreylinh] Editing Documents.
+    * [Tha Chanthy] Update Project Charter and Stakeholder Analysis
+
 
 
