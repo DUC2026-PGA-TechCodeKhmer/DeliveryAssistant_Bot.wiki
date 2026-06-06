@@ -65,9 +65,9 @@
 * **Attending:** [Thai Phanet], [Nok Sreylinh], [Tha Channthy], [Born Chantha], Phol Pheas]
 * **Status:** Phase 5 Audit
 * **Decisions Made:**
-    1. Choice database in telegram bot : "Database Schema"
-    2. Meeting to think to build Structure Diagram Database. 
-    3. Write diagram System Architecture for project.
+    1. Update and Render code.
+    2. Meeting to think about build Structure project. 
+    3. Check Hosting in bot.
 
 * **Action Items:**
     * [Thai Phanet] to finish the Wiki setup.
