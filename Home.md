@@ -4,7 +4,7 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 
 ## 🚀 Quick Links
 * **Live Bot:** [t.me/YourBotHandle](@autosenderBaggage_phone_bot)
-* **Project Board:** [Link to GitHub Project] (https://github.com/DUC2026-PGA-TechCodeKhmer/DeliveryAssistant_Bot.git)]
+* **Project Board:** [Link to GitHub Project] (https://github.com/orgs/DUC2026-PGA-TechCodeKhmer/projects/2)]
 * **Team Organization:** [Link to GitHub Org] (https://github.com/DUC2026-PGA-TechCodeKhmer)]
 
 ## 📋 Project Summary
